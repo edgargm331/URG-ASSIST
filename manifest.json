@@ -1,0 +1,74 @@
+{
+  "id": "./",
+  "name": "Urg Assist — Urgencias Médico-Quirúrgicas",
+  "short_name": "Urg Assist",
+  "description": "PWA clínica 100% offline para Urgencias Médico-Quirúrgicas (México): vasoactivos, SRI, Triage, ATLS, ACLS, toxicología, protocolos, receta Art. 29-30 RIS y notas NOM-004-SSA3-2012.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "es-MX",
+  "dir": "ltr",
+  "background_color": "#0b0b0c",
+  "theme_color": "#0b0b0c",
+  "categories": [
+    "medical",
+    "utilities",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Motor de Urgencias",
+      "short_name": "Motor",
+      "description": "Bombas, SRI, Triage, ATLS, Quemados, Gasometría, EVC y TEP",
+      "url": "./index.html#tab-motor",
+      "icons": [
+        {
+          "src": "./icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Choque y Crítico",
+      "short_name": "Choque",
+      "description": "ACLS, arritmias, toxicología, anafilaxia, status epiléptico y sepsis",
+      "url": "./index.html#tab-choque",
+      "icons": [
+        {
+          "src": "./icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Notas NOM-004",
+      "short_name": "Notas",
+      "description": "8 notas clínicas de Urgencias con dictado es-MX y filtro PII",
+      "url": "./index.html#tab-notas",
+      "icons": [
+        {
+          "src": "./icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}

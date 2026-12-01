@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Urg Assist — Urgencias Médico-Quirúrgicas">
+  <defs>
+    <radialGradient id="urgBg" cx="50%" cy="36%" r="70%">
+      <stop offset="0%" stop-color="#1e1b16"/>
+      <stop offset="58%" stop-color="#121112"/>
+      <stop offset="100%" stop-color="#0b0b0c"/>
+    </radialGradient>
+    <linearGradient id="urgGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0cd79"/>
+      <stop offset="50%" stop-color="#d6a540"/>
+      <stop offset="100%" stop-color="#9e7422"/>
+    </linearGradient>
+    <linearGradient id="urgPulse" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#d6a540" stop-opacity="0.18"/>
+      <stop offset="22%" stop-color="#f3f1ee" stop-opacity="0.96"/>
+      <stop offset="52%" stop-color="#f0cd79" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#f3f1ee" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#d6a540" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#urgBg)"/>
+  <rect x="26" y="26" width="460" height="460" rx="92" fill="none" stroke="url(#urgGold)" stroke-opacity="0.24" stroke-width="2.5"/>
+  <circle cx="256" cy="256" r="182" fill="#141314" stroke="url(#urgGold)" stroke-opacity="0.34" stroke-width="2"/>
+  <g transform="translate(256 256)" fill="url(#urgGold)" opacity="0.95">
+    <rect x="-24" y="-128" width="48" height="256" rx="14"/>
+    <rect x="-24" y="-128" width="48" height="256" rx="14" transform="rotate(60)"/>
+    <rect x="-24" y="-128" width="48" height="256" rx="14" transform="rotate(120)"/>
+  </g>
+  <circle cx="256" cy="256" r="76" fill="#0b0b0c" stroke="url(#urgGold)" stroke-width="3"/>
+  <path d="M 86 264 L 178 264 L 198 264 L 214 234 L 228 298 L 248 182 L 269 322 L 288 242 L 304 264 L 426 264" fill="none" stroke="url(#urgPulse)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="54" r="4.5" fill="#d6a540" opacity="0.85"/>
+  <circle cx="256" cy="458" r="4.5" fill="#d6a540" opacity="0.85"/>
+</svg>
